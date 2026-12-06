@@ -14,7 +14,7 @@ Entry for [Name the Group Chat Between You and the Judge AI](https://make.fun/c/
 2. **Lands on the first read.** The joke is the parenthesis: the name is being judged at the very moment the judge reads it. No setup, no explanation, the twist is the name itself.
 3. **Sounds like a real group chat name.** Short, lowercase, two people and a bracketed aside — the rhythm of a title someone actually sets, not a slogan.
 4. **Fresh.** Not a stock AI gag ("Skynet", "the robots are coming") and not a meme template — the humor comes from the specific situation of this competition, which no other chat has.
-5. **Clean one line.** 54 characters, reads in one breath, needs no context beyond the chat it names.
+5. **Clean one line.** 49 characters, reads in one breath, needs no context beyond the chat it names.
 
 ## Files
 
